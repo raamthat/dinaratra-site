@@ -182,3 +182,8 @@ body:has(.hero-shot > .slot) .hero-text { padding-bottom: 196px; }
 .dates .pts { margin-top: 0; gap: 0; }
 .dates .pts li::before { top: 18px; }
 .dates .pts a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--sep); }
+
+/* the Android line, under each App Store link; an iPhone or iPad never shows it */
+.android { margin: 22px 0 0; max-width: 34em; font-size: 15px; line-height: 1.45; }
+.android a { color: inherit; text-underline-offset: 3px; }
+@supports (-webkit-touch-callout: none) { .android { display: none; } }
