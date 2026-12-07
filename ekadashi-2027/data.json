@@ -1,0 +1,2123 @@
+{
+ "year": 2027,
+ "page": "ekadashi",
+ "cities": [
+  {
+   "label": "New York",
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "tz": "America/New_York"
+  },
+  {
+   "label": "Chicago",
+   "lat": 41.85003,
+   "lon": -87.65005,
+   "tz": "America/Chicago"
+  },
+  {
+   "label": "Houston",
+   "lat": 29.76328,
+   "lon": -95.36327,
+   "tz": "America/Chicago"
+  },
+  {
+   "label": "Los Angeles",
+   "lat": 34.05223,
+   "lon": -118.24368,
+   "tz": "America/Los_Angeles"
+  },
+  {
+   "label": "San Francisco Bay Area",
+   "lat": 37.77493,
+   "lon": -122.41942,
+   "tz": "America/Los_Angeles"
+  },
+  {
+   "label": "Toronto",
+   "lat": 43.70643,
+   "lon": -79.39864,
+   "tz": "America/Toronto"
+  },
+  {
+   "label": "London",
+   "lat": 51.50853,
+   "lon": -0.12574,
+   "tz": "Europe/London"
+  },
+  {
+   "label": "Dubai",
+   "lat": 25.07725,
+   "lon": 55.30927,
+   "tz": "Asia/Dubai"
+  },
+  {
+   "label": "Singapore",
+   "lat": 1.28967,
+   "lon": 103.85007,
+   "tz": "Asia/Singapore"
+  },
+  {
+   "label": "New Delhi",
+   "lat": 28.62137,
+   "lon": 77.2148,
+   "tz": "Asia/Kolkata"
+  },
+  {
+   "label": "Mumbai",
+   "lat": 19.07283,
+   "lon": 72.88261,
+   "tz": "Asia/Kolkata"
+  },
+  {
+   "label": "Bengaluru",
+   "lat": 12.97194,
+   "lon": 77.59369,
+   "tz": "Asia/Kolkata"
+  },
+  {
+   "label": "Hyderabad",
+   "lat": 17.38405,
+   "lon": 78.45636,
+   "tz": "Asia/Kolkata"
+  },
+  {
+   "label": "Chennai",
+   "lat": 13.08784,
+   "lon": 80.27847,
+   "tz": "Asia/Kolkata"
+  },
+  {
+   "label": "Kolkata",
+   "lat": 22.56263,
+   "lon": 88.36304,
+   "tz": "Asia/Kolkata"
+  }
+ ],
+ "rows": [
+  {
+   "name": "Ekadashi",
+   "id": "ekadasi",
+   "cities": {
+    "New Delhi": {
+     "first": "2027-01-03",
+     "last": null,
+     "window": null
+    },
+    "New York": {
+     "first": "2027-01-02",
+     "last": null,
+     "window": null
+    },
+    "Chicago": {
+     "first": "2027-01-02",
+     "last": null,
+     "window": null
+    },
+    "Houston": {
+     "first": "2027-01-02",
+     "last": null,
+     "window": null
+    },
+    "Los Angeles": {
+     "first": "2027-01-02",
+     "last": null,
+     "window": null
+    },
+    "San Francisco Bay Area": {
+     "first": "2027-01-02",
+     "last": null,
+     "window": null
+    },
+    "Toronto": {
+     "first": "2027-01-02",
+     "last": null,
+     "window": null
+    },
+    "London": {
+     "first": "2027-01-03",
+     "last": null,
+     "window": null
+    },
+    "Dubai": {
+     "first": "2027-01-03",
+     "last": null,
+     "window": null
+    },
+    "Singapore": {
+     "first": "2027-01-03",
+     "last": null,
+     "window": null
+    },
+    "Mumbai": {
+     "first": "2027-01-03",
+     "last": null,
+     "window": null
+    },
+    "Bengaluru": {
+     "first": "2027-01-03",
+     "last": null,
+     "window": null
+    },
+    "Hyderabad": {
+     "first": "2027-01-03",
+     "last": null,
+     "window": null
+    },
+    "Chennai": {
+     "first": "2027-01-03",
+     "last": null,
+     "window": null
+    },
+    "Kolkata": {
+     "first": "2027-01-03",
+     "last": null,
+     "window": null
+    }
+   }
+  },
+  {
+   "name": "Ekadashi",
+   "id": "ekadasi",
+   "cities": {
+    "New Delhi": {
+     "first": "2027-01-18",
+     "last": null,
+     "window": null
+    },
+    "New York": {
+     "first": "2027-01-18",
+     "last": null,
+     "window": null
+    },
+    "Chicago": {
+     "first": "2027-01-18",
+     "last": null,
+     "window": null
+    },
+    "Houston": {
+     "first": "2027-01-18",
+     "last": null,
+     "window": null
+    },
+    "Los Angeles": {
+     "first": "2027-01-18",
+     "last": null,
+     "window": null
+    },
+    "San Francisco Bay Area": {
+     "first": "2027-01-18",
+     "last": null,
+     "window": null
+    },
+    "Toronto": {
+     "first": "2027-01-18",
+     "last": null,
+     "window": null
+    },
+    "London": {
+     "first": "2027-01-18",
+     "last": null,
+     "window": null
+    },
+    "Dubai": {
+     "first": "2027-01-18",
+     "last": null,
+     "window": null
+    },
+    "Singapore": {
+     "first": "2027-01-18",
+     "last": null,
+     "window": null
+    },
+    "Mumbai": {
+     "first": "2027-01-18",
+     "last": null,
+     "window": null
+    },
+    "Bengaluru": {
+     "first": "2027-01-18",
+     "last": null,
+     "window": null
+    },
+    "Hyderabad": {
+     "first": "2027-01-18",
+     "last": null,
+     "window": null
+    },
+    "Chennai": {
+     "first": "2027-01-18",
+     "last": null,
+     "window": null
+    },
+    "Kolkata": {
+     "first": "2027-01-18",
+     "last": null,
+     "window": null
+    }
+   }
+  },
+  {
+   "name": "Ekadashi",
+   "id": "ekadasi",
+   "cities": {
+    "New Delhi": {
+     "first": "2027-02-02",
+     "last": null,
+     "window": null
+    },
+    "New York": {
+     "first": "2027-02-01",
+     "last": null,
+     "window": null
+    },
+    "Chicago": {
+     "first": "2027-02-01",
+     "last": null,
+     "window": null
+    },
+    "Houston": {
+     "first": "2027-02-01",
+     "last": null,
+     "window": null
+    },
+    "Los Angeles": {
+     "first": "2027-02-01",
+     "last": null,
+     "window": null
+    },
+    "San Francisco Bay Area": {
+     "first": "2027-02-01",
+     "last": null,
+     "window": null
+    },
+    "Toronto": {
+     "first": "2027-02-01",
+     "last": null,
+     "window": null
+    },
+    "London": {
+     "first": "2027-02-01",
+     "last": null,
+     "window": null
+    },
+    "Dubai": {
+     "first": "2027-02-02",
+     "last": null,
+     "window": null
+    },
+    "Singapore": {
+     "first": "2027-02-02",
+     "last": null,
+     "window": null
+    },
+    "Mumbai": {
+     "first": "2027-02-02",
+     "last": null,
+     "window": null
+    },
+    "Bengaluru": {
+     "first": "2027-02-02",
+     "last": null,
+     "window": null
+    },
+    "Hyderabad": {
+     "first": "2027-02-02",
+     "last": null,
+     "window": null
+    },
+    "Chennai": {
+     "first": "2027-02-02",
+     "last": null,
+     "window": null
+    },
+    "Kolkata": {
+     "first": "2027-02-02",
+     "last": null,
+     "window": null
+    }
+   }
+  },
+  {
+   "name": "Ekadashi",
+   "id": "ekadasi",
+   "cities": {
+    "New Delhi": {
+     "first": "2027-02-17",
+     "last": null,
+     "window": null
+    },
+    "New York": {
+     "first": "2027-02-16",
+     "last": null,
+     "window": null
+    },
+    "Chicago": {
+     "first": "2027-02-16",
+     "last": null,
+     "window": null
+    },
+    "Houston": {
+     "first": "2027-02-16",
+     "last": null,
+     "window": null
+    },
+    "Los Angeles": {
+     "first": "2027-02-16",
+     "last": null,
+     "window": null
+    },
+    "San Francisco Bay Area": {
+     "first": "2027-02-16",
+     "last": null,
+     "window": null
+    },
+    "Toronto": {
+     "first": "2027-02-16",
+     "last": null,
+     "window": null
+    },
+    "London": {
+     "first": "2027-02-17",
+     "last": null,
+     "window": null
+    },
+    "Dubai": {
+     "first": "2027-02-17",
+     "last": null,
+     "window": null
+    },
+    "Singapore": {
+     "first": "2027-02-17",
+     "last": null,
+     "window": null
+    },
+    "Mumbai": {
+     "first": "2027-02-17",
+     "last": null,
+     "window": null
+    },
+    "Bengaluru": {
+     "first": "2027-02-17",
+     "last": null,
+     "window": null
+    },
+    "Hyderabad": {
+     "first": "2027-02-17",
+     "last": null,
+     "window": null
+    },
+    "Chennai": {
+     "first": "2027-02-17",
+     "last": null,
+     "window": null
+    },
+    "Kolkata": {
+     "first": "2027-02-17",
+     "last": null,
+     "window": null
+    }
+   }
+  },
+  {
+   "name": "Ekadashi",
+   "id": "ekadasi",
+   "cities": {
+    "New Delhi": {
+     "first": "2027-03-04",
+     "last": null,
+     "window": null
+    },
+    "New York": {
+     "first": "2027-03-03",
+     "last": null,
+     "window": null
+    },
+    "Chicago": {
+     "first": "2027-03-03",
+     "last": null,
+     "window": null
+    },
+    "Houston": {
+     "first": "2027-03-03",
+     "last": null,
+     "window": null
+    },
+    "Los Angeles": {
+     "first": "2027-03-03",
+     "last": null,
+     "window": null
+    },
+    "San Francisco Bay Area": {
+     "first": "2027-03-03",
+     "last": null,
+     "window": null
+    },
+    "Toronto": {
+     "first": "2027-03-03",
+     "last": null,
+     "window": null
+    },
+    "London": {
+     "first": "2027-03-03",
+     "last": null,
+     "window": null
+    },
+    "Dubai": {
+     "first": "2027-03-03",
+     "last": null,
+     "window": null
+    },
+    "Singapore": {
+     "first": "2027-03-04",
+     "last": null,
+     "window": null
+    },
+    "Mumbai": {
+     "first": "2027-03-04",
+     "last": null,
+     "window": null
+    },
+    "Bengaluru": {
+     "first": "2027-03-04",
+     "last": null,
+     "window": null
+    },
+    "Hyderabad": {
+     "first": "2027-03-04",
+     "last": null,
+     "window": null
+    },
+    "Chennai": {
+     "first": "2027-03-04",
+     "last": null,
+     "window": null
+    },
+    "Kolkata": {
+     "first": "2027-03-04",
+     "last": null,
+     "window": null
+    }
+   }
+  },
+  {
+   "name": "Ekadashi",
+   "id": "ekadasi",
+   "cities": {
+    "New Delhi": {
+     "first": "2027-03-18",
+     "last": null,
+     "window": null
+    },
+    "New York": {
+     "first": "2027-03-18",
+     "last": null,
+     "window": null
+    },
+    "Chicago": {
+     "first": "2027-03-18",
+     "last": null,
+     "window": null
+    },
+    "Houston": {
+     "first": "2027-03-18",
+     "last": null,
+     "window": null
+    },
+    "Los Angeles": {
+     "first": "2027-03-18",
+     "last": null,
+     "window": null
+    },
+    "San Francisco Bay Area": {
+     "first": "2027-03-18",
+     "last": null,
+     "window": null
+    },
+    "Toronto": {
+     "first": "2027-03-18",
+     "last": null,
+     "window": null
+    },
+    "London": {
+     "first": "2027-03-18",
+     "last": null,
+     "window": null
+    },
+    "Dubai": {
+     "first": "2027-03-18",
+     "last": null,
+     "window": null
+    },
+    "Singapore": {
+     "first": "2027-03-18",
+     "last": null,
+     "window": null
+    },
+    "Mumbai": {
+     "first": "2027-03-18",
+     "last": null,
+     "window": null
+    },
+    "Bengaluru": {
+     "first": "2027-03-18",
+     "last": null,
+     "window": null
+    },
+    "Hyderabad": {
+     "first": "2027-03-18",
+     "last": null,
+     "window": null
+    },
+    "Chennai": {
+     "first": "2027-03-18",
+     "last": null,
+     "window": null
+    },
+    "Kolkata": {
+     "first": "2027-03-18",
+     "last": null,
+     "window": null
+    }
+   }
+  },
+  {
+   "name": "Ekadashi",
+   "id": "ekadasi",
+   "cities": {
+    "New Delhi": {
+     "first": "2027-04-02",
+     "last": null,
+     "window": null
+    },
+    "New York": {
+     "first": "2027-04-02",
+     "last": null,
+     "window": null
+    },
+    "Chicago": {
+     "first": "2027-04-02",
+     "last": null,
+     "window": null
+    },
+    "Houston": {
+     "first": "2027-04-02",
+     "last": null,
+     "window": null
+    },
+    "Los Angeles": {
+     "first": "2027-04-02",
+     "last": null,
+     "window": null
+    },
+    "San Francisco Bay Area": {
+     "first": "2027-04-02",
+     "last": null,
+     "window": null
+    },
+    "Toronto": {
+     "first": "2027-04-02",
+     "last": null,
+     "window": null
+    },
+    "London": {
+     "first": "2027-04-02",
+     "last": null,
+     "window": null
+    },
+    "Dubai": {
+     "first": "2027-04-02",
+     "last": null,
+     "window": null
+    },
+    "Singapore": {
+     "first": "2027-04-02",
+     "last": null,
+     "window": null
+    },
+    "Mumbai": {
+     "first": "2027-04-02",
+     "last": null,
+     "window": null
+    },
+    "Bengaluru": {
+     "first": "2027-04-02",
+     "last": null,
+     "window": null
+    },
+    "Hyderabad": {
+     "first": "2027-04-02",
+     "last": null,
+     "window": null
+    },
+    "Chennai": {
+     "first": "2027-04-02",
+     "last": null,
+     "window": null
+    },
+    "Kolkata": {
+     "first": "2027-04-02",
+     "last": null,
+     "window": null
+    }
+   }
+  },
+  {
+   "name": "Ekadashi",
+   "id": "ekadasi",
+   "cities": {
+    "New Delhi": {
+     "first": "2027-04-17",
+     "last": null,
+     "window": null
+    },
+    "New York": {
+     "first": "2027-04-16",
+     "last": null,
+     "window": null
+    },
+    "Chicago": {
+     "first": "2027-04-16",
+     "last": null,
+     "window": null
+    },
+    "Houston": {
+     "first": "2027-04-16",
+     "last": null,
+     "window": null
+    },
+    "Los Angeles": {
+     "first": "2027-04-16",
+     "last": null,
+     "window": null
+    },
+    "San Francisco Bay Area": {
+     "first": "2027-04-16",
+     "last": null,
+     "window": null
+    },
+    "Toronto": {
+     "first": "2027-04-16",
+     "last": null,
+     "window": null
+    },
+    "London": {
+     "first": "2027-04-16",
+     "last": null,
+     "window": null
+    },
+    "Dubai": {
+     "first": "2027-04-17",
+     "last": null,
+     "window": null
+    },
+    "Singapore": {
+     "first": "2027-04-17",
+     "last": null,
+     "window": null
+    },
+    "Mumbai": {
+     "first": "2027-04-17",
+     "last": null,
+     "window": null
+    },
+    "Bengaluru": {
+     "first": "2027-04-17",
+     "last": null,
+     "window": null
+    },
+    "Hyderabad": {
+     "first": "2027-04-17",
+     "last": null,
+     "window": null
+    },
+    "Chennai": {
+     "first": "2027-04-17",
+     "last": null,
+     "window": null
+    },
+    "Kolkata": {
+     "first": "2027-04-17",
+     "last": null,
+     "window": null
+    }
+   }
+  },
+  {
+   "name": "Ekadashi",
+   "id": "ekadasi",
+   "cities": {
+    "New Delhi": {
+     "first": "2027-05-02",
+     "last": null,
+     "window": null
+    },
+    "New York": {
+     "first": "2027-05-02",
+     "last": null,
+     "window": null
+    },
+    "Chicago": {
+     "first": "2027-05-02",
+     "last": null,
+     "window": null
+    },
+    "Houston": {
+     "first": "2027-05-02",
+     "last": null,
+     "window": null
+    },
+    "Los Angeles": {
+     "first": "2027-05-02",
+     "last": null,
+     "window": null
+    },
+    "San Francisco Bay Area": {
+     "first": "2027-05-02",
+     "last": null,
+     "window": null
+    },
+    "Toronto": {
+     "first": "2027-05-02",
+     "last": null,
+     "window": null
+    },
+    "London": {
+     "first": "2027-05-02",
+     "last": null,
+     "window": null
+    },
+    "Dubai": {
+     "first": "2027-05-02",
+     "last": null,
+     "window": null
+    },
+    "Singapore": {
+     "first": "2027-05-02",
+     "last": null,
+     "window": null
+    },
+    "Mumbai": {
+     "first": "2027-05-02",
+     "last": null,
+     "window": null
+    },
+    "Bengaluru": {
+     "first": "2027-05-02",
+     "last": null,
+     "window": null
+    },
+    "Hyderabad": {
+     "first": "2027-05-02",
+     "last": null,
+     "window": null
+    },
+    "Chennai": {
+     "first": "2027-05-02",
+     "last": null,
+     "window": null
+    },
+    "Kolkata": {
+     "first": "2027-05-02",
+     "last": null,
+     "window": null
+    }
+   }
+  },
+  {
+   "name": "Ekadashi",
+   "id": "ekadasi",
+   "cities": {
+    "New Delhi": {
+     "first": "2027-05-16",
+     "last": null,
+     "window": null
+    },
+    "New York": {
+     "first": "2027-05-16",
+     "last": null,
+     "window": null
+    },
+    "Chicago": {
+     "first": "2027-05-16",
+     "last": null,
+     "window": null
+    },
+    "Houston": {
+     "first": "2027-05-15",
+     "last": null,
+     "window": null
+    },
+    "Los Angeles": {
+     "first": "2027-05-15",
+     "last": null,
+     "window": null
+    },
+    "San Francisco Bay Area": {
+     "first": "2027-05-15",
+     "last": null,
+     "window": null
+    },
+    "Toronto": {
+     "first": "2027-05-16",
+     "last": null,
+     "window": null
+    },
+    "London": {
+     "first": "2027-05-16",
+     "last": null,
+     "window": null
+    },
+    "Dubai": {
+     "first": "2027-05-16",
+     "last": null,
+     "window": null
+    },
+    "Singapore": {
+     "first": "2027-05-16",
+     "last": null,
+     "window": null
+    },
+    "Mumbai": {
+     "first": "2027-05-16",
+     "last": null,
+     "window": null
+    },
+    "Bengaluru": {
+     "first": "2027-05-16",
+     "last": null,
+     "window": null
+    },
+    "Hyderabad": {
+     "first": "2027-05-16",
+     "last": null,
+     "window": null
+    },
+    "Chennai": {
+     "first": "2027-05-16",
+     "last": null,
+     "window": null
+    },
+    "Kolkata": {
+     "first": "2027-05-16",
+     "last": null,
+     "window": null
+    }
+   }
+  },
+  {
+   "name": "Ekadashi",
+   "id": "ekadasi",
+   "cities": {
+    "New Delhi": {
+     "first": "2027-06-01",
+     "last": null,
+     "window": null
+    },
+    "New York": {
+     "first": "2027-05-31",
+     "last": null,
+     "window": null
+    },
+    "Chicago": {
+     "first": "2027-05-31",
+     "last": null,
+     "window": null
+    },
+    "Houston": {
+     "first": "2027-05-31",
+     "last": null,
+     "window": null
+    },
+    "Los Angeles": {
+     "first": "2027-05-31",
+     "last": null,
+     "window": null
+    },
+    "San Francisco Bay Area": {
+     "first": "2027-05-31",
+     "last": null,
+     "window": null
+    },
+    "Toronto": {
+     "first": "2027-05-31",
+     "last": null,
+     "window": null
+    },
+    "London": {
+     "first": "2027-05-31",
+     "last": null,
+     "window": null
+    },
+    "Dubai": {
+     "first": "2027-06-01",
+     "last": null,
+     "window": null
+    },
+    "Singapore": {
+     "first": "2027-06-01",
+     "last": null,
+     "window": null
+    },
+    "Mumbai": {
+     "first": "2027-06-01",
+     "last": null,
+     "window": null
+    },
+    "Bengaluru": {
+     "first": "2027-06-01",
+     "last": null,
+     "window": null
+    },
+    "Hyderabad": {
+     "first": "2027-06-01",
+     "last": null,
+     "window": null
+    },
+    "Chennai": {
+     "first": "2027-06-01",
+     "last": null,
+     "window": null
+    },
+    "Kolkata": {
+     "first": "2027-06-01",
+     "last": null,
+     "window": null
+    }
+   }
+  },
+  {
+   "name": "Ekadashi",
+   "id": "ekadasi",
+   "cities": {
+    "New Delhi": {
+     "first": "2027-06-14",
+     "last": null,
+     "window": null
+    },
+    "New York": {
+     "first": "2027-06-14",
+     "last": null,
+     "window": null
+    },
+    "Chicago": {
+     "first": "2027-06-14",
+     "last": null,
+     "window": null
+    },
+    "Houston": {
+     "first": "2027-06-14",
+     "last": null,
+     "window": null
+    },
+    "Los Angeles": {
+     "first": "2027-06-14",
+     "last": null,
+     "window": null
+    },
+    "San Francisco Bay Area": {
+     "first": "2027-06-14",
+     "last": null,
+     "window": null
+    },
+    "Toronto": {
+     "first": "2027-06-14",
+     "last": null,
+     "window": null
+    },
+    "London": {
+     "first": "2027-06-14",
+     "last": null,
+     "window": null
+    },
+    "Dubai": {
+     "first": "2027-06-14",
+     "last": null,
+     "window": null
+    },
+    "Singapore": {
+     "first": "2027-06-14",
+     "last": null,
+     "window": null
+    },
+    "Mumbai": {
+     "first": "2027-06-14",
+     "last": null,
+     "window": null
+    },
+    "Bengaluru": {
+     "first": "2027-06-14",
+     "last": null,
+     "window": null
+    },
+    "Hyderabad": {
+     "first": "2027-06-14",
+     "last": null,
+     "window": null
+    },
+    "Chennai": {
+     "first": "2027-06-14",
+     "last": null,
+     "window": null
+    },
+    "Kolkata": {
+     "first": "2027-06-14",
+     "last": null,
+     "window": null
+    }
+   }
+  },
+  {
+   "name": "Ekadashi",
+   "id": "ekadasi",
+   "cities": {
+    "New Delhi": {
+     "first": "2027-06-30",
+     "last": null,
+     "window": null
+    },
+    "New York": {
+     "first": "2027-06-30",
+     "last": null,
+     "window": null
+    },
+    "Chicago": {
+     "first": "2027-06-30",
+     "last": null,
+     "window": null
+    },
+    "Houston": {
+     "first": "2027-06-30",
+     "last": null,
+     "window": null
+    },
+    "Los Angeles": {
+     "first": "2027-06-29",
+     "last": null,
+     "window": null
+    },
+    "San Francisco Bay Area": {
+     "first": "2027-06-29",
+     "last": null,
+     "window": null
+    },
+    "Toronto": {
+     "first": "2027-06-30",
+     "last": null,
+     "window": null
+    },
+    "London": {
+     "first": "2027-06-30",
+     "last": null,
+     "window": null
+    },
+    "Dubai": {
+     "first": "2027-06-30",
+     "last": null,
+     "window": null
+    },
+    "Singapore": {
+     "first": "2027-06-30",
+     "last": null,
+     "window": null
+    },
+    "Mumbai": {
+     "first": "2027-06-30",
+     "last": null,
+     "window": null
+    },
+    "Bengaluru": {
+     "first": "2027-06-30",
+     "last": null,
+     "window": null
+    },
+    "Hyderabad": {
+     "first": "2027-06-30",
+     "last": null,
+     "window": null
+    },
+    "Chennai": {
+     "first": "2027-06-30",
+     "last": null,
+     "window": null
+    },
+    "Kolkata": {
+     "first": "2027-06-30",
+     "last": null,
+     "window": null
+    }
+   }
+  },
+  {
+   "name": "Ekadashi",
+   "id": "ekadasi",
+   "cities": {
+    "New Delhi": {
+     "first": "2027-07-14",
+     "last": null,
+     "window": null
+    },
+    "New York": {
+     "first": "2027-07-13",
+     "last": null,
+     "window": null
+    },
+    "Chicago": {
+     "first": "2027-07-13",
+     "last": null,
+     "window": null
+    },
+    "Houston": {
+     "first": "2027-07-13",
+     "last": null,
+     "window": null
+    },
+    "Los Angeles": {
+     "first": "2027-07-13",
+     "last": null,
+     "window": null
+    },
+    "San Francisco Bay Area": {
+     "first": "2027-07-13",
+     "last": null,
+     "window": null
+    },
+    "Toronto": {
+     "first": "2027-07-13",
+     "last": null,
+     "window": null
+    },
+    "London": {
+     "first": "2027-07-14",
+     "last": null,
+     "window": null
+    },
+    "Dubai": {
+     "first": "2027-07-14",
+     "last": null,
+     "window": null
+    },
+    "Singapore": {
+     "first": "2027-07-14",
+     "last": null,
+     "window": null
+    },
+    "Mumbai": {
+     "first": "2027-07-14",
+     "last": null,
+     "window": null
+    },
+    "Bengaluru": {
+     "first": "2027-07-14",
+     "last": null,
+     "window": null
+    },
+    "Hyderabad": {
+     "first": "2027-07-14",
+     "last": null,
+     "window": null
+    },
+    "Chennai": {
+     "first": "2027-07-14",
+     "last": null,
+     "window": null
+    },
+    "Kolkata": {
+     "first": "2027-07-14",
+     "last": null,
+     "window": null
+    }
+   }
+  },
+  {
+   "name": "Ekadashi",
+   "id": "ekadasi",
+   "cities": {
+    "New Delhi": {
+     "first": "2027-07-29",
+     "last": null,
+     "window": null
+    },
+    "New York": {
+     "first": "2027-07-29",
+     "last": null,
+     "window": null
+    },
+    "Chicago": {
+     "first": "2027-07-29",
+     "last": null,
+     "window": null
+    },
+    "Houston": {
+     "first": "2027-07-29",
+     "last": null,
+     "window": null
+    },
+    "Los Angeles": {
+     "first": "2027-07-29",
+     "last": null,
+     "window": null
+    },
+    "San Francisco Bay Area": {
+     "first": "2027-07-29",
+     "last": null,
+     "window": null
+    },
+    "Toronto": {
+     "first": "2027-07-29",
+     "last": null,
+     "window": null
+    },
+    "London": {
+     "first": "2027-07-29",
+     "last": null,
+     "window": null
+    },
+    "Dubai": {
+     "first": "2027-07-29",
+     "last": null,
+     "window": null
+    },
+    "Singapore": {
+     "first": "2027-07-29",
+     "last": null,
+     "window": null
+    },
+    "Mumbai": {
+     "first": "2027-07-29",
+     "last": null,
+     "window": null
+    },
+    "Bengaluru": {
+     "first": "2027-07-29",
+     "last": null,
+     "window": null
+    },
+    "Hyderabad": {
+     "first": "2027-07-29",
+     "last": null,
+     "window": null
+    },
+    "Chennai": {
+     "first": "2027-07-29",
+     "last": null,
+     "window": null
+    },
+    "Kolkata": {
+     "first": "2027-07-29",
+     "last": null,
+     "window": null
+    }
+   }
+  },
+  {
+   "name": "Ekadashi",
+   "id": "ekadasi",
+   "cities": {
+    "New Delhi": {
+     "first": "2027-08-12",
+     "last": null,
+     "window": null
+    },
+    "New York": {
+     "first": "2027-08-12",
+     "last": null,
+     "window": null
+    },
+    "Chicago": {
+     "first": "2027-08-12",
+     "last": null,
+     "window": null
+    },
+    "Houston": {
+     "first": "2027-08-12",
+     "last": null,
+     "window": null
+    },
+    "Los Angeles": {
+     "first": "2027-08-12",
+     "last": null,
+     "window": null
+    },
+    "San Francisco Bay Area": {
+     "first": "2027-08-12",
+     "last": null,
+     "window": null
+    },
+    "Toronto": {
+     "first": "2027-08-12",
+     "last": null,
+     "window": null
+    },
+    "London": {
+     "first": "2027-08-12",
+     "last": null,
+     "window": null
+    },
+    "Dubai": {
+     "first": "2027-08-12",
+     "last": null,
+     "window": null
+    },
+    "Singapore": {
+     "first": "2027-08-12",
+     "last": null,
+     "window": null
+    },
+    "Mumbai": {
+     "first": "2027-08-12",
+     "last": null,
+     "window": null
+    },
+    "Bengaluru": {
+     "first": "2027-08-12",
+     "last": null,
+     "window": null
+    },
+    "Hyderabad": {
+     "first": "2027-08-12",
+     "last": null,
+     "window": null
+    },
+    "Chennai": {
+     "first": "2027-08-12",
+     "last": null,
+     "window": null
+    },
+    "Kolkata": {
+     "first": "2027-08-12",
+     "last": null,
+     "window": null
+    }
+   }
+  },
+  {
+   "name": "Ekadashi",
+   "id": "ekadasi",
+   "cities": {
+    "New Delhi": {
+     "first": "2027-08-28",
+     "last": null,
+     "window": null
+    },
+    "New York": {
+     "first": "2027-08-27",
+     "last": null,
+     "window": null
+    },
+    "Chicago": {
+     "first": "2027-08-27",
+     "last": null,
+     "window": null
+    },
+    "Houston": {
+     "first": "2027-08-27",
+     "last": null,
+     "window": null
+    },
+    "Los Angeles": {
+     "first": "2027-08-27",
+     "last": null,
+     "window": null
+    },
+    "San Francisco Bay Area": {
+     "first": "2027-08-27",
+     "last": null,
+     "window": null
+    },
+    "Toronto": {
+     "first": "2027-08-27",
+     "last": null,
+     "window": null
+    },
+    "London": {
+     "first": "2027-08-27",
+     "last": null,
+     "window": null
+    },
+    "Dubai": {
+     "first": "2027-08-28",
+     "last": null,
+     "window": null
+    },
+    "Singapore": {
+     "first": "2027-08-28",
+     "last": null,
+     "window": null
+    },
+    "Mumbai": {
+     "first": "2027-08-28",
+     "last": null,
+     "window": null
+    },
+    "Bengaluru": {
+     "first": "2027-08-28",
+     "last": null,
+     "window": null
+    },
+    "Hyderabad": {
+     "first": "2027-08-28",
+     "last": null,
+     "window": null
+    },
+    "Chennai": {
+     "first": "2027-08-28",
+     "last": null,
+     "window": null
+    },
+    "Kolkata": {
+     "first": "2027-08-28",
+     "last": null,
+     "window": null
+    }
+   }
+  },
+  {
+   "name": "Ekadashi",
+   "id": "ekadasi",
+   "cities": {
+    "New Delhi": {
+     "first": "2027-09-11",
+     "last": null,
+     "window": null
+    },
+    "New York": {
+     "first": "2027-09-11",
+     "last": null,
+     "window": null
+    },
+    "Chicago": {
+     "first": "2027-09-11",
+     "last": null,
+     "window": null
+    },
+    "Houston": {
+     "first": "2027-09-11",
+     "last": null,
+     "window": null
+    },
+    "Los Angeles": {
+     "first": "2027-09-11",
+     "last": null,
+     "window": null
+    },
+    "San Francisco Bay Area": {
+     "first": "2027-09-11",
+     "last": null,
+     "window": null
+    },
+    "Toronto": {
+     "first": "2027-09-11",
+     "last": null,
+     "window": null
+    },
+    "London": {
+     "first": "2027-09-11",
+     "last": null,
+     "window": null
+    },
+    "Dubai": {
+     "first": "2027-09-11",
+     "last": null,
+     "window": null
+    },
+    "Singapore": {
+     "first": "2027-09-11",
+     "last": null,
+     "window": null
+    },
+    "Mumbai": {
+     "first": "2027-09-11",
+     "last": null,
+     "window": null
+    },
+    "Bengaluru": {
+     "first": "2027-09-11",
+     "last": null,
+     "window": null
+    },
+    "Hyderabad": {
+     "first": "2027-09-11",
+     "last": null,
+     "window": null
+    },
+    "Chennai": {
+     "first": "2027-09-11",
+     "last": null,
+     "window": null
+    },
+    "Kolkata": {
+     "first": "2027-09-11",
+     "last": null,
+     "window": null
+    }
+   }
+  },
+  {
+   "name": "Ekadashi",
+   "id": "ekadasi",
+   "cities": {
+    "New Delhi": {
+     "first": "2027-09-26",
+     "last": null,
+     "window": null
+    },
+    "New York": {
+     "first": "2027-09-26",
+     "last": null,
+     "window": null
+    },
+    "Chicago": {
+     "first": "2027-09-25",
+     "last": null,
+     "window": null
+    },
+    "Houston": {
+     "first": "2027-09-25",
+     "last": null,
+     "window": null
+    },
+    "Los Angeles": {
+     "first": "2027-09-25",
+     "last": null,
+     "window": null
+    },
+    "San Francisco Bay Area": {
+     "first": "2027-09-25",
+     "last": null,
+     "window": null
+    },
+    "Toronto": {
+     "first": "2027-09-26",
+     "last": null,
+     "window": null
+    },
+    "London": {
+     "first": "2027-09-26",
+     "last": null,
+     "window": null
+    },
+    "Dubai": {
+     "first": "2027-09-26",
+     "last": null,
+     "window": null
+    },
+    "Singapore": {
+     "first": "2027-09-26",
+     "last": null,
+     "window": null
+    },
+    "Mumbai": {
+     "first": "2027-09-26",
+     "last": null,
+     "window": null
+    },
+    "Bengaluru": {
+     "first": "2027-09-26",
+     "last": null,
+     "window": null
+    },
+    "Hyderabad": {
+     "first": "2027-09-26",
+     "last": null,
+     "window": null
+    },
+    "Chennai": {
+     "first": "2027-09-26",
+     "last": null,
+     "window": null
+    },
+    "Kolkata": {
+     "first": "2027-09-26",
+     "last": null,
+     "window": null
+    }
+   }
+  },
+  {
+   "name": "Ekadashi",
+   "id": "ekadasi",
+   "cities": {
+    "New Delhi": {
+     "first": "2027-10-11",
+     "last": null,
+     "window": null
+    },
+    "New York": {
+     "first": "2027-10-10",
+     "last": null,
+     "window": null
+    },
+    "Chicago": {
+     "first": "2027-10-10",
+     "last": null,
+     "window": null
+    },
+    "Houston": {
+     "first": "2027-10-10",
+     "last": null,
+     "window": null
+    },
+    "Los Angeles": {
+     "first": "2027-10-10",
+     "last": null,
+     "window": null
+    },
+    "San Francisco Bay Area": {
+     "first": "2027-10-10",
+     "last": null,
+     "window": null
+    },
+    "Toronto": {
+     "first": "2027-10-10",
+     "last": null,
+     "window": null
+    },
+    "London": {
+     "first": "2027-10-11",
+     "last": null,
+     "window": null
+    },
+    "Dubai": {
+     "first": "2027-10-11",
+     "last": null,
+     "window": null
+    },
+    "Singapore": {
+     "first": "2027-10-11",
+     "last": null,
+     "window": null
+    },
+    "Mumbai": {
+     "first": "2027-10-11",
+     "last": null,
+     "window": null
+    },
+    "Bengaluru": {
+     "first": "2027-10-11",
+     "last": null,
+     "window": null
+    },
+    "Hyderabad": {
+     "first": "2027-10-11",
+     "last": null,
+     "window": null
+    },
+    "Chennai": {
+     "first": "2027-10-11",
+     "last": null,
+     "window": null
+    },
+    "Kolkata": {
+     "first": "2027-10-11",
+     "last": null,
+     "window": null
+    }
+   }
+  },
+  {
+   "name": "Ekadashi",
+   "id": "ekadasi",
+   "cities": {
+    "New Delhi": {
+     "first": "2027-10-25",
+     "last": null,
+     "window": null
+    },
+    "New York": {
+     "first": "2027-10-25",
+     "last": null,
+     "window": null
+    },
+    "Chicago": {
+     "first": "2027-10-25",
+     "last": null,
+     "window": null
+    },
+    "Houston": {
+     "first": "2027-10-25",
+     "last": null,
+     "window": null
+    },
+    "Los Angeles": {
+     "first": "2027-10-25",
+     "last": null,
+     "window": null
+    },
+    "San Francisco Bay Area": {
+     "first": "2027-10-25",
+     "last": null,
+     "window": null
+    },
+    "Toronto": {
+     "first": "2027-10-25",
+     "last": null,
+     "window": null
+    },
+    "London": {
+     "first": "2027-10-25",
+     "last": null,
+     "window": null
+    },
+    "Dubai": {
+     "first": "2027-10-25",
+     "last": null,
+     "window": null
+    },
+    "Singapore": {
+     "first": "2027-10-25",
+     "last": null,
+     "window": null
+    },
+    "Mumbai": {
+     "first": "2027-10-25",
+     "last": null,
+     "window": null
+    },
+    "Bengaluru": {
+     "first": "2027-10-25",
+     "last": null,
+     "window": null
+    },
+    "Hyderabad": {
+     "first": "2027-10-25",
+     "last": null,
+     "window": null
+    },
+    "Chennai": {
+     "first": "2027-10-25",
+     "last": null,
+     "window": null
+    },
+    "Kolkata": {
+     "first": "2027-10-25",
+     "last": null,
+     "window": null
+    }
+   }
+  },
+  {
+   "name": "Ekadashi",
+   "id": "ekadasi",
+   "cities": {
+    "New Delhi": {
+     "first": "2027-11-10",
+     "last": null,
+     "window": null
+    },
+    "New York": {
+     "first": "2027-11-09",
+     "last": null,
+     "window": null
+    },
+    "Chicago": {
+     "first": "2027-11-09",
+     "last": null,
+     "window": null
+    },
+    "Houston": {
+     "first": "2027-11-09",
+     "last": null,
+     "window": null
+    },
+    "Los Angeles": {
+     "first": "2027-11-09",
+     "last": null,
+     "window": null
+    },
+    "San Francisco Bay Area": {
+     "first": "2027-11-09",
+     "last": null,
+     "window": null
+    },
+    "Toronto": {
+     "first": "2027-11-09",
+     "last": null,
+     "window": null
+    },
+    "London": {
+     "first": "2027-11-09",
+     "last": null,
+     "window": null
+    },
+    "Dubai": {
+     "first": "2027-11-10",
+     "last": null,
+     "window": null
+    },
+    "Singapore": {
+     "first": "2027-11-10",
+     "last": null,
+     "window": null
+    },
+    "Mumbai": {
+     "first": "2027-11-10",
+     "last": null,
+     "window": null
+    },
+    "Bengaluru": {
+     "first": "2027-11-10",
+     "last": null,
+     "window": null
+    },
+    "Hyderabad": {
+     "first": "2027-11-10",
+     "last": null,
+     "window": null
+    },
+    "Chennai": {
+     "first": "2027-11-10",
+     "last": null,
+     "window": null
+    },
+    "Kolkata": {
+     "first": "2027-11-10",
+     "last": null,
+     "window": null
+    }
+   }
+  },
+  {
+   "name": "Ekadashi",
+   "id": "ekadasi",
+   "cities": {
+    "New Delhi": {
+     "first": "2027-11-24",
+     "last": null,
+     "window": null
+    },
+    "New York": {
+     "first": "2027-11-23",
+     "last": null,
+     "window": null
+    },
+    "Chicago": {
+     "first": "2027-11-23",
+     "last": null,
+     "window": null
+    },
+    "Houston": {
+     "first": "2027-11-23",
+     "last": null,
+     "window": null
+    },
+    "Los Angeles": {
+     "first": "2027-11-23",
+     "last": null,
+     "window": null
+    },
+    "San Francisco Bay Area": {
+     "first": "2027-11-23",
+     "last": null,
+     "window": null
+    },
+    "Toronto": {
+     "first": "2027-11-23",
+     "last": null,
+     "window": null
+    },
+    "London": {
+     "first": "2027-11-23",
+     "last": null,
+     "window": null
+    },
+    "Dubai": {
+     "first": "2027-11-24",
+     "last": null,
+     "window": null
+    },
+    "Singapore": {
+     "first": "2027-11-24",
+     "last": null,
+     "window": null
+    },
+    "Mumbai": {
+     "first": "2027-11-24",
+     "last": null,
+     "window": null
+    },
+    "Bengaluru": {
+     "first": "2027-11-24",
+     "last": null,
+     "window": null
+    },
+    "Hyderabad": {
+     "first": "2027-11-24",
+     "last": null,
+     "window": null
+    },
+    "Chennai": {
+     "first": "2027-11-24",
+     "last": null,
+     "window": null
+    },
+    "Kolkata": {
+     "first": "2027-11-24",
+     "last": null,
+     "window": null
+    }
+   }
+  },
+  {
+   "name": "Ekadashi",
+   "id": "ekadasi",
+   "cities": {
+    "New Delhi": {
+     "first": "2027-12-09",
+     "last": null,
+     "window": null
+    },
+    "New York": {
+     "first": "2027-12-09",
+     "last": null,
+     "window": null
+    },
+    "Chicago": {
+     "first": "2027-12-09",
+     "last": null,
+     "window": null
+    },
+    "Houston": {
+     "first": "2027-12-09",
+     "last": null,
+     "window": null
+    },
+    "Los Angeles": {
+     "first": "2027-12-09",
+     "last": null,
+     "window": null
+    },
+    "San Francisco Bay Area": {
+     "first": "2027-12-09",
+     "last": null,
+     "window": null
+    },
+    "Toronto": {
+     "first": "2027-12-09",
+     "last": null,
+     "window": null
+    },
+    "London": {
+     "first": "2027-12-09",
+     "last": null,
+     "window": null
+    },
+    "Dubai": {
+     "first": "2027-12-09",
+     "last": null,
+     "window": null
+    },
+    "Singapore": {
+     "first": "2027-12-09",
+     "last": null,
+     "window": null
+    },
+    "Mumbai": {
+     "first": "2027-12-09",
+     "last": null,
+     "window": null
+    },
+    "Bengaluru": {
+     "first": "2027-12-09",
+     "last": null,
+     "window": null
+    },
+    "Hyderabad": {
+     "first": "2027-12-09",
+     "last": null,
+     "window": null
+    },
+    "Chennai": {
+     "first": "2027-12-09",
+     "last": null,
+     "window": null
+    },
+    "Kolkata": {
+     "first": "2027-12-09",
+     "last": null,
+     "window": null
+    }
+   }
+  },
+  {
+   "name": "Ekadashi",
+   "id": "ekadasi",
+   "cities": {
+    "New Delhi": {
+     "first": "2027-12-23",
+     "last": null,
+     "window": null
+    },
+    "New York": {
+     "first": "2027-12-23",
+     "last": null,
+     "window": null
+    },
+    "Chicago": {
+     "first": "2027-12-23",
+     "last": null,
+     "window": null
+    },
+    "Houston": {
+     "first": "2027-12-23",
+     "last": null,
+     "window": null
+    },
+    "Los Angeles": {
+     "first": "2027-12-23",
+     "last": null,
+     "window": null
+    },
+    "San Francisco Bay Area": {
+     "first": "2027-12-23",
+     "last": null,
+     "window": null
+    },
+    "Toronto": {
+     "first": "2027-12-23",
+     "last": null,
+     "window": null
+    },
+    "London": {
+     "first": "2027-12-23",
+     "last": null,
+     "window": null
+    },
+    "Dubai": {
+     "first": "2027-12-23",
+     "last": null,
+     "window": null
+    },
+    "Singapore": {
+     "first": "2027-12-23",
+     "last": null,
+     "window": null
+    },
+    "Mumbai": {
+     "first": "2027-12-23",
+     "last": null,
+     "window": null
+    },
+    "Bengaluru": {
+     "first": "2027-12-23",
+     "last": null,
+     "window": null
+    },
+    "Hyderabad": {
+     "first": "2027-12-23",
+     "last": null,
+     "window": null
+    },
+    "Chennai": {
+     "first": "2027-12-23",
+     "last": null,
+     "window": null
+    },
+    "Kolkata": {
+     "first": "2027-12-23",
+     "last": null,
+     "window": null
+    }
+   }
+  }
+ ]
+}

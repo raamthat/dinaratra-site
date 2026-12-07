@@ -172,3 +172,13 @@ body:has(.hero-shot > .slot) .hero-text { padding-bottom: 196px; }
   body:has(.hero-shot > .slot) .hero-text { padding-bottom: 150px; }
 }
 .brand img.icon { border-radius: 23%; }
+
+/* the dates menu: on a narrow screen the header's links take their own row, and the home page's list is one column */
+@container site (max-width: 479px) {
+  .hdr .wrap { flex-wrap: wrap; gap: 0; padding-top: 8px; }
+  .hdr nav { width: 100%; margin-left: -10px; }
+}
+.feat.dates .wrap { grid-template-columns: minmax(0, 1fr); }
+.dates .pts { margin-top: 0; gap: 0; }
+.dates .pts li::before { top: 18px; }
+.dates .pts a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--sep); }

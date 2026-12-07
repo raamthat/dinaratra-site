@@ -1,0 +1,1221 @@
+{
+ "year": 2027,
+ "page": "eclipses",
+ "cities": [
+  {
+   "label": "New York",
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "tz": "America/New_York"
+  },
+  {
+   "label": "Chicago",
+   "lat": 41.85003,
+   "lon": -87.65005,
+   "tz": "America/Chicago"
+  },
+  {
+   "label": "Houston",
+   "lat": 29.76328,
+   "lon": -95.36327,
+   "tz": "America/Chicago"
+  },
+  {
+   "label": "Los Angeles",
+   "lat": 34.05223,
+   "lon": -118.24368,
+   "tz": "America/Los_Angeles"
+  },
+  {
+   "label": "San Francisco Bay Area",
+   "lat": 37.77493,
+   "lon": -122.41942,
+   "tz": "America/Los_Angeles"
+  },
+  {
+   "label": "Toronto",
+   "lat": 43.70643,
+   "lon": -79.39864,
+   "tz": "America/Toronto"
+  },
+  {
+   "label": "London",
+   "lat": 51.50853,
+   "lon": -0.12574,
+   "tz": "Europe/London"
+  },
+  {
+   "label": "Dubai",
+   "lat": 25.07725,
+   "lon": 55.30927,
+   "tz": "Asia/Dubai"
+  },
+  {
+   "label": "Singapore",
+   "lat": 1.28967,
+   "lon": 103.85007,
+   "tz": "Asia/Singapore"
+  },
+  {
+   "label": "New Delhi",
+   "lat": 28.62137,
+   "lon": 77.2148,
+   "tz": "Asia/Kolkata"
+  },
+  {
+   "label": "Mumbai",
+   "lat": 19.07283,
+   "lon": 72.88261,
+   "tz": "Asia/Kolkata"
+  },
+  {
+   "label": "Bengaluru",
+   "lat": 12.97194,
+   "lon": 77.59369,
+   "tz": "Asia/Kolkata"
+  },
+  {
+   "label": "Hyderabad",
+   "lat": 17.38405,
+   "lon": 78.45636,
+   "tz": "Asia/Kolkata"
+  },
+  {
+   "label": "Chennai",
+   "lat": 13.08784,
+   "lon": 80.27847,
+   "tz": "Asia/Kolkata"
+  },
+  {
+   "label": "Kolkata",
+   "lat": 22.56263,
+   "lon": 88.36304,
+   "tz": "Asia/Kolkata"
+  }
+ ],
+ "rows": [
+  {
+   "moon_utc": "2027-02-06T15:56:07+00:00",
+   "kind": "Solar eclipse",
+   "table": false,
+   "cities": {
+    "New York": {
+     "visible": [],
+     "contacts": {
+      "c1": null,
+      "c2": null,
+      "max": null,
+      "c3": null,
+      "c4": null
+     },
+     "kind": "solar"
+    },
+    "Chicago": {
+     "visible": [],
+     "contacts": {
+      "c1": null,
+      "c2": null,
+      "max": null,
+      "c3": null,
+      "c4": null
+     },
+     "kind": "solar"
+    },
+    "Houston": {
+     "visible": [],
+     "contacts": {
+      "c1": null,
+      "c2": null,
+      "max": null,
+      "c3": null,
+      "c4": null
+     },
+     "kind": "solar"
+    },
+    "Los Angeles": {
+     "visible": [],
+     "contacts": {
+      "c1": null,
+      "c2": null,
+      "max": null,
+      "c3": null,
+      "c4": null
+     },
+     "kind": "solar"
+    },
+    "San Francisco Bay Area": {
+     "visible": [],
+     "contacts": {
+      "c1": null,
+      "c2": null,
+      "max": null,
+      "c3": null,
+      "c4": null
+     },
+     "kind": "solar"
+    },
+    "Toronto": {
+     "visible": [],
+     "contacts": {
+      "c1": null,
+      "c2": null,
+      "max": null,
+      "c3": null,
+      "c4": null
+     },
+     "kind": "solar"
+    },
+    "London": {
+     "visible": [],
+     "contacts": {
+      "c1": null,
+      "c2": null,
+      "max": null,
+      "c3": null,
+      "c4": null
+     },
+     "kind": "solar"
+    },
+    "Dubai": {
+     "visible": [],
+     "contacts": {
+      "c1": "2027-02-06T20:35:42+04:00",
+      "c2": null,
+      "max": "2027-02-06T21:22:29+04:00",
+      "c3": null,
+      "c4": "2027-02-06T22:07:22+04:00"
+     },
+     "kind": "solar_partial"
+    },
+    "Singapore": {
+     "visible": [],
+     "contacts": {
+      "c1": "2027-02-06T23:31:05+08:00",
+      "c2": "2027-02-07T00:16:26+08:00",
+      "max": "2027-02-07T00:17:23+08:00",
+      "c3": "2027-02-07T00:18:20+08:00",
+      "c4": "2027-02-07T01:03:09+08:00"
+     },
+     "kind": "solar_annular"
+    },
+    "New Delhi": {
+     "visible": [],
+     "contacts": {
+      "c1": "2027-02-06T21:49:29+05:30",
+      "c2": null,
+      "max": "2027-02-06T22:28:45+05:30",
+      "c3": null,
+      "c4": "2027-02-06T23:07:10+05:30"
+     },
+     "kind": "solar_partial"
+    },
+    "Mumbai": {
+     "visible": [],
+     "contacts": {
+      "c1": "2027-02-06T21:45:11+05:30",
+      "c2": null,
+      "max": "2027-02-06T22:32:04+05:30",
+      "c3": null,
+      "c4": "2027-02-06T23:17:32+05:30"
+     },
+     "kind": "solar_partial"
+    },
+    "Bengaluru": {
+     "visible": [],
+     "contacts": {
+      "c1": "2027-02-06T21:36:48+05:30",
+      "c2": null,
+      "max": "2027-02-06T22:24:48+05:30",
+      "c3": null,
+      "c4": "2027-02-06T23:11:25+05:30"
+     },
+     "kind": "solar_partial"
+    },
+    "Hyderabad": {
+     "visible": [],
+     "contacts": {
+      "c1": "2027-02-06T21:38:23+05:30",
+      "c2": null,
+      "max": "2027-02-06T22:25:02+05:30",
+      "c3": null,
+      "c4": "2027-02-06T23:10:25+05:30"
+     },
+     "kind": "solar_partial"
+    },
+    "Chennai": {
+     "visible": [],
+     "contacts": {
+      "c1": "2027-02-06T21:33:58+05:30",
+      "c2": null,
+      "max": "2027-02-06T22:21:35+05:30",
+      "c3": null,
+      "c4": "2027-02-06T23:07:55+05:30"
+     },
+     "kind": "solar_partial"
+    },
+    "Kolkata": {
+     "visible": [],
+     "contacts": {
+      "c1": "2027-02-06T21:32:06+05:30",
+      "c2": null,
+      "max": "2027-02-06T22:14:13+05:30",
+      "c3": null,
+      "c4": "2027-02-06T22:55:35+05:30"
+     },
+     "kind": "solar_partial"
+    }
+   }
+  },
+  {
+   "moon_utc": "2027-02-20T23:23:39+00:00",
+   "kind": "Penumbral lunar eclipse",
+   "table": true,
+   "cities": {
+    "New York": {
+     "visible": [
+      [
+       "2027-02-20T17:37:14-05:00",
+       "2027-02-20T20:13:57-05:00"
+      ]
+     ],
+     "contacts": {
+      "p1": "2027-02-20T16:13:02-05:00",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-02-20T20:13:57-05:00"
+     },
+     "kind": "lunar_penumbral",
+     "greatest": "2027-02-20T18:13:32-05:00"
+    },
+    "Chicago": {
+     "visible": [
+      [
+       "2027-02-20T17:33:22-06:00",
+       "2027-02-20T19:13:57-06:00"
+      ]
+     ],
+     "contacts": {
+      "p1": "2027-02-20T15:13:02-06:00",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-02-20T19:13:57-06:00"
+     },
+     "kind": "lunar_penumbral",
+     "greatest": "2027-02-20T17:13:32-06:00"
+    },
+    "Houston": {
+     "visible": [
+      [
+       "2027-02-20T18:18:13-06:00",
+       "2027-02-20T19:13:57-06:00"
+      ]
+     ],
+     "contacts": {
+      "p1": "2027-02-20T15:13:02-06:00",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-02-20T19:13:57-06:00"
+     },
+     "kind": "lunar_penumbral",
+     "greatest": "2027-02-20T17:13:32-06:00"
+    },
+    "Los Angeles": {
+     "visible": [],
+     "contacts": {
+      "p1": "2027-02-20T13:13:02-08:00",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-02-20T17:13:57-08:00"
+     },
+     "kind": "lunar_penumbral"
+    },
+    "San Francisco Bay Area": {
+     "visible": [],
+     "contacts": {
+      "p1": "2027-02-20T13:13:02-08:00",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-02-20T17:13:57-08:00"
+     },
+     "kind": "lunar_penumbral"
+    },
+    "Toronto": {
+     "visible": [
+      [
+       "2027-02-20T17:56:12-05:00",
+       "2027-02-20T20:13:57-05:00"
+      ]
+     ],
+     "contacts": {
+      "p1": "2027-02-20T16:13:02-05:00",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-02-20T20:13:57-05:00"
+     },
+     "kind": "lunar_penumbral",
+     "greatest": "2027-02-20T18:13:32-05:00"
+    },
+    "London": {
+     "visible": [
+      [
+       "2027-02-20T21:13:02+00:00",
+       "2027-02-21T01:13:57+00:00"
+      ]
+     ],
+     "contacts": {
+      "p1": "2027-02-20T21:13:02+00:00",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-02-21T01:13:57+00:00"
+     },
+     "kind": "lunar_penumbral",
+     "greatest": "2027-02-20T23:13:32+00:00"
+    },
+    "Dubai": {
+     "visible": [
+      [
+       "2027-02-21T01:13:02+04:00",
+       "2027-02-21T05:13:57+04:00"
+      ]
+     ],
+     "contacts": {
+      "p1": "2027-02-21T01:13:02+04:00",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-02-21T05:13:57+04:00"
+     },
+     "kind": "lunar_penumbral",
+     "greatest": "2027-02-21T03:13:32+04:00"
+    },
+    "Singapore": {
+     "visible": [
+      [
+       "2027-02-21T05:13:02+08:00",
+       "2027-02-21T07:13:09+08:00"
+      ]
+     ],
+     "contacts": {
+      "p1": "2027-02-21T05:13:02+08:00",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-02-21T09:13:57+08:00"
+     },
+     "kind": "lunar_penumbral",
+     "greatest": "2027-02-21T07:13:32+08:00"
+    },
+    "New Delhi": {
+     "visible": [
+      [
+       "2027-02-21T02:43:02+05:30",
+       "2027-02-21T06:43:57+05:30"
+      ]
+     ],
+     "contacts": {
+      "p1": "2027-02-21T02:43:02+05:30",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-02-21T06:43:57+05:30"
+     },
+     "kind": "lunar_penumbral",
+     "greatest": "2027-02-21T04:43:32+05:30"
+    },
+    "Mumbai": {
+     "visible": [
+      [
+       "2027-02-21T02:43:02+05:30",
+       "2027-02-21T06:43:57+05:30"
+      ]
+     ],
+     "contacts": {
+      "p1": "2027-02-21T02:43:02+05:30",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-02-21T06:43:57+05:30"
+     },
+     "kind": "lunar_penumbral",
+     "greatest": "2027-02-21T04:43:32+05:30"
+    },
+    "Bengaluru": {
+     "visible": [
+      [
+       "2027-02-21T02:43:02+05:30",
+       "2027-02-21T06:39:50+05:30"
+      ]
+     ],
+     "contacts": {
+      "p1": "2027-02-21T02:43:02+05:30",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-02-21T06:43:57+05:30"
+     },
+     "kind": "lunar_penumbral",
+     "greatest": "2027-02-21T04:43:32+05:30"
+    },
+    "Hyderabad": {
+     "visible": [
+      [
+       "2027-02-21T02:43:02+05:30",
+       "2027-02-21T06:39:23+05:30"
+      ]
+     ],
+     "contacts": {
+      "p1": "2027-02-21T02:43:02+05:30",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-02-21T06:43:57+05:30"
+     },
+     "kind": "lunar_penumbral",
+     "greatest": "2027-02-21T04:43:32+05:30"
+    },
+    "Chennai": {
+     "visible": [
+      [
+       "2027-02-21T02:43:02+05:30",
+       "2027-02-21T06:28:51+05:30"
+      ]
+     ],
+     "contacts": {
+      "p1": "2027-02-21T02:43:02+05:30",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-02-21T06:43:57+05:30"
+     },
+     "kind": "lunar_penumbral",
+     "greatest": "2027-02-21T04:43:32+05:30"
+    },
+    "Kolkata": {
+     "visible": [
+      [
+       "2027-02-21T02:43:02+05:30",
+       "2027-02-21T06:02:27+05:30"
+      ]
+     ],
+     "contacts": {
+      "p1": "2027-02-21T02:43:02+05:30",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-02-21T06:43:57+05:30"
+     },
+     "kind": "lunar_penumbral",
+     "greatest": "2027-02-21T04:43:32+05:30"
+    }
+   },
+   "greatest_utc": "2027-02-20T23:13:32+00:00"
+  },
+  {
+   "moon_utc": "2027-07-18T15:44:55+00:00",
+   "kind": "Penumbral lunar eclipse",
+   "table": true,
+   "cities": {
+    "New York": {
+     "visible": [],
+     "contacts": {
+      "p1": "2027-07-18T11:55:55-04:00",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-07-18T12:11:31-04:00"
+     },
+     "kind": "lunar_penumbral"
+    },
+    "Chicago": {
+     "visible": [],
+     "contacts": {
+      "p1": "2027-07-18T10:55:55-05:00",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-07-18T11:11:31-05:00"
+     },
+     "kind": "lunar_penumbral"
+    },
+    "Houston": {
+     "visible": [],
+     "contacts": {
+      "p1": "2027-07-18T10:55:55-05:00",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-07-18T11:11:31-05:00"
+     },
+     "kind": "lunar_penumbral"
+    },
+    "Los Angeles": {
+     "visible": [],
+     "contacts": {
+      "p1": "2027-07-18T08:55:55-07:00",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-07-18T09:11:31-07:00"
+     },
+     "kind": "lunar_penumbral"
+    },
+    "San Francisco Bay Area": {
+     "visible": [],
+     "contacts": {
+      "p1": "2027-07-18T08:55:55-07:00",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-07-18T09:11:31-07:00"
+     },
+     "kind": "lunar_penumbral"
+    },
+    "Toronto": {
+     "visible": [],
+     "contacts": {
+      "p1": "2027-07-18T11:55:55-04:00",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-07-18T12:11:31-04:00"
+     },
+     "kind": "lunar_penumbral"
+    },
+    "London": {
+     "visible": [],
+     "contacts": {
+      "p1": "2027-07-18T16:55:55+01:00",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-07-18T17:11:31+01:00"
+     },
+     "kind": "lunar_penumbral"
+    },
+    "Dubai": {
+     "visible": [
+      [
+       "2027-07-18T19:55:55+04:00",
+       "2027-07-18T20:11:31+04:00"
+      ]
+     ],
+     "contacts": {
+      "p1": "2027-07-18T19:55:55+04:00",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-07-18T20:11:31+04:00"
+     },
+     "kind": "lunar_penumbral",
+     "greatest": "2027-07-18T20:03:45+04:00",
+     "cell": "The Moon is up here, but this eclipse is too slight to see."
+    },
+    "Singapore": {
+     "visible": [
+      [
+       "2027-07-18T23:55:55+08:00",
+       "2027-07-19T00:11:31+08:00"
+      ]
+     ],
+     "contacts": {
+      "p1": "2027-07-18T23:55:55+08:00",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-07-19T00:11:31+08:00"
+     },
+     "kind": "lunar_penumbral",
+     "greatest": "2027-07-19T00:03:45+08:00",
+     "cell": "The Moon is up here, but this eclipse is too slight to see."
+    },
+    "New Delhi": {
+     "visible": [
+      [
+       "2027-07-18T21:25:55+05:30",
+       "2027-07-18T21:41:31+05:30"
+      ]
+     ],
+     "contacts": {
+      "p1": "2027-07-18T21:25:55+05:30",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-07-18T21:41:31+05:30"
+     },
+     "kind": "lunar_penumbral",
+     "greatest": "2027-07-18T21:33:45+05:30",
+     "cell": "The Moon is up here, but this eclipse is too slight to see."
+    },
+    "Mumbai": {
+     "visible": [
+      [
+       "2027-07-18T21:25:55+05:30",
+       "2027-07-18T21:41:31+05:30"
+      ]
+     ],
+     "contacts": {
+      "p1": "2027-07-18T21:25:55+05:30",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-07-18T21:41:31+05:30"
+     },
+     "kind": "lunar_penumbral",
+     "greatest": "2027-07-18T21:33:45+05:30",
+     "cell": "The Moon is up here, but this eclipse is too slight to see."
+    },
+    "Bengaluru": {
+     "visible": [
+      [
+       "2027-07-18T21:25:55+05:30",
+       "2027-07-18T21:41:31+05:30"
+      ]
+     ],
+     "contacts": {
+      "p1": "2027-07-18T21:25:55+05:30",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-07-18T21:41:31+05:30"
+     },
+     "kind": "lunar_penumbral",
+     "greatest": "2027-07-18T21:33:45+05:30",
+     "cell": "The Moon is up here, but this eclipse is too slight to see."
+    },
+    "Hyderabad": {
+     "visible": [
+      [
+       "2027-07-18T21:25:55+05:30",
+       "2027-07-18T21:41:31+05:30"
+      ]
+     ],
+     "contacts": {
+      "p1": "2027-07-18T21:25:55+05:30",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-07-18T21:41:31+05:30"
+     },
+     "kind": "lunar_penumbral",
+     "greatest": "2027-07-18T21:33:45+05:30",
+     "cell": "The Moon is up here, but this eclipse is too slight to see."
+    },
+    "Chennai": {
+     "visible": [
+      [
+       "2027-07-18T21:25:55+05:30",
+       "2027-07-18T21:41:31+05:30"
+      ]
+     ],
+     "contacts": {
+      "p1": "2027-07-18T21:25:55+05:30",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-07-18T21:41:31+05:30"
+     },
+     "kind": "lunar_penumbral",
+     "greatest": "2027-07-18T21:33:45+05:30",
+     "cell": "The Moon is up here, but this eclipse is too slight to see."
+    },
+    "Kolkata": {
+     "visible": [
+      [
+       "2027-07-18T21:25:55+05:30",
+       "2027-07-18T21:41:31+05:30"
+      ]
+     ],
+     "contacts": {
+      "p1": "2027-07-18T21:25:55+05:30",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-07-18T21:41:31+05:30"
+     },
+     "kind": "lunar_penumbral",
+     "greatest": "2027-07-18T21:33:45+05:30",
+     "cell": "The Moon is up here, but this eclipse is too slight to see."
+    }
+   },
+   "greatest_utc": "2027-07-18T16:03:45+00:00"
+  },
+  {
+   "moon_utc": "2027-08-02T10:05:14+00:00",
+   "kind": "Solar eclipse",
+   "table": true,
+   "cities": {
+    "New York": {
+     "visible": [],
+     "contacts": {
+      "c1": "2027-08-02T04:07:34-04:00",
+      "c2": null,
+      "max": "2027-08-02T04:43:30-04:00",
+      "c3": null,
+      "c4": "2027-08-02T05:20:49-04:00"
+     },
+     "kind": "solar_partial"
+    },
+    "Chicago": {
+     "visible": [],
+     "contacts": {
+      "c1": "2027-08-02T03:25:01-05:00",
+      "c2": null,
+      "max": "2027-08-02T03:52:53-05:00",
+      "c3": null,
+      "c4": "2027-08-02T04:21:27-05:00"
+     },
+     "kind": "solar_partial"
+    },
+    "Houston": {
+     "visible": [],
+     "contacts": {
+      "c1": "2027-08-02T03:21:08-05:00",
+      "c2": null,
+      "max": "2027-08-02T03:55:44-05:00",
+      "c3": null,
+      "c4": "2027-08-02T04:31:20-05:00"
+     },
+     "kind": "solar_partial"
+    },
+    "Los Angeles": {
+     "visible": [],
+     "contacts": {
+      "c1": "2027-08-02T01:59:11-07:00",
+      "c2": null,
+      "max": "2027-08-02T02:17:32-07:00",
+      "c3": null,
+      "c4": "2027-08-02T02:36:05-07:00"
+     },
+     "kind": "solar_partial"
+    },
+    "San Francisco Bay Area": {
+     "visible": [],
+     "contacts": {
+      "c1": null,
+      "c2": null,
+      "max": null,
+      "c3": null,
+      "c4": null
+     },
+     "kind": "solar"
+    },
+    "Toronto": {
+     "visible": [],
+     "contacts": {
+      "c1": "2027-08-02T04:17:45-04:00",
+      "c2": null,
+      "max": "2027-08-02T04:48:18-04:00",
+      "c3": null,
+      "c4": "2027-08-02T05:19:45-04:00"
+     },
+     "kind": "solar_partial"
+    },
+    "London": {
+     "visible": [
+      [
+       "2027-08-02T09:03:38+01:00",
+       "2027-08-02T10:59:31+01:00"
+      ]
+     ],
+     "contacts": {
+      "c1": "2027-08-02T09:03:38+01:00",
+      "c2": null,
+      "max": "2027-08-02T10:00:08+01:00",
+      "c3": null,
+      "c4": "2027-08-02T10:59:31+01:00"
+     },
+     "kind": "solar_partial"
+    },
+    "Dubai": {
+     "visible": [
+      [
+       "2027-08-02T13:33:53+04:00",
+       "2027-08-02T15:48:19+04:00"
+      ]
+     ],
+     "contacts": {
+      "c1": "2027-08-02T13:33:53+04:00",
+      "c2": null,
+      "max": "2027-08-02T14:44:10+04:00",
+      "c3": null,
+      "c4": "2027-08-02T15:48:19+04:00"
+     },
+     "kind": "solar_partial"
+    },
+    "Singapore": {
+     "visible": [
+      [
+       "2027-08-02T18:52:27+08:00",
+       "2027-08-02T19:12:32+08:00"
+      ]
+     ],
+     "contacts": {
+      "c1": "2027-08-02T18:52:27+08:00",
+      "c2": null,
+      "max": "2027-08-02T19:37:01+08:00",
+      "c3": null,
+      "c4": "2027-08-02T20:18:46+08:00"
+     },
+     "kind": "solar_partial"
+    },
+    "New Delhi": {
+     "visible": [
+      [
+       "2027-08-02T15:53:44+05:30",
+       "2027-08-02T17:02:56+05:30"
+      ]
+     ],
+     "contacts": {
+      "c1": "2027-08-02T15:53:44+05:30",
+      "c2": null,
+      "max": "2027-08-02T16:29:20+05:30",
+      "c3": null,
+      "c4": "2027-08-02T17:02:56+05:30"
+     },
+     "kind": "solar_partial"
+    },
+    "Mumbai": {
+     "visible": [
+      [
+       "2027-08-02T15:47:27+05:30",
+       "2027-08-02T17:31:33+05:30"
+      ]
+     ],
+     "contacts": {
+      "c1": "2027-08-02T15:47:27+05:30",
+      "c2": null,
+      "max": "2027-08-02T16:41:47+05:30",
+      "c3": null,
+      "c4": "2027-08-02T17:31:33+05:30"
+     },
+     "kind": "solar_partial"
+    },
+    "Bengaluru": {
+     "visible": [
+      [
+       "2027-08-02T15:58:57+05:30",
+       "2027-08-02T17:43:14+05:30"
+      ]
+     ],
+     "contacts": {
+      "c1": "2027-08-02T15:58:57+05:30",
+      "c2": null,
+      "max": "2027-08-02T16:53:27+05:30",
+      "c3": null,
+      "c4": "2027-08-02T17:43:14+05:30"
+     },
+     "kind": "solar_partial"
+    },
+    "Hyderabad": {
+     "visible": [
+      [
+       "2027-08-02T15:58:11+05:30",
+       "2027-08-02T17:33:14+05:30"
+      ]
+     ],
+     "contacts": {
+      "c1": "2027-08-02T15:58:11+05:30",
+      "c2": null,
+      "max": "2027-08-02T16:47:39+05:30",
+      "c3": null,
+      "c4": "2027-08-02T17:33:14+05:30"
+     },
+     "kind": "solar_partial"
+    },
+    "Chennai": {
+     "visible": [
+      [
+       "2027-08-02T16:02:46+05:30",
+       "2027-08-02T17:41:53+05:30"
+      ]
+     ],
+     "contacts": {
+      "c1": "2027-08-02T16:02:46+05:30",
+      "c2": null,
+      "max": "2027-08-02T16:54:27+05:30",
+      "c3": null,
+      "c4": "2027-08-02T17:41:53+05:30"
+     },
+     "kind": "solar_partial"
+    },
+    "Kolkata": {
+     "visible": [
+      [
+       "2027-08-02T16:14:30+05:30",
+       "2027-08-02T17:12:10+05:30"
+      ]
+     ],
+     "contacts": {
+      "c1": "2027-08-02T16:14:30+05:30",
+      "c2": null,
+      "max": "2027-08-02T16:44:05+05:30",
+      "c3": null,
+      "c4": "2027-08-02T17:12:10+05:30"
+     },
+     "kind": "solar_partial"
+    }
+   }
+  },
+  {
+   "moon_utc": "2027-08-17T07:28:41+00:00",
+   "kind": "Penumbral lunar eclipse",
+   "table": true,
+   "cities": {
+    "New York": {
+     "visible": [
+      [
+       "2027-08-17T01:25:22-04:00",
+       "2027-08-17T05:03:46-04:00"
+      ]
+     ],
+     "contacts": {
+      "p1": "2027-08-17T01:25:22-04:00",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-08-17T05:03:46-04:00"
+     },
+     "kind": "lunar_penumbral",
+     "greatest": "2027-08-17T03:14:32-04:00"
+    },
+    "Chicago": {
+     "visible": [
+      [
+       "2027-08-17T00:25:22-05:00",
+       "2027-08-17T04:03:46-05:00"
+      ]
+     ],
+     "contacts": {
+      "p1": "2027-08-17T00:25:22-05:00",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-08-17T04:03:46-05:00"
+     },
+     "kind": "lunar_penumbral",
+     "greatest": "2027-08-17T02:14:32-05:00"
+    },
+    "Houston": {
+     "visible": [
+      [
+       "2027-08-17T00:25:22-05:00",
+       "2027-08-17T04:03:46-05:00"
+      ]
+     ],
+     "contacts": {
+      "p1": "2027-08-17T00:25:22-05:00",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-08-17T04:03:46-05:00"
+     },
+     "kind": "lunar_penumbral",
+     "greatest": "2027-08-17T02:14:32-05:00"
+    },
+    "Los Angeles": {
+     "visible": [
+      [
+       "2027-08-16T22:25:22-07:00",
+       "2027-08-17T02:03:46-07:00"
+      ]
+     ],
+     "contacts": {
+      "p1": "2027-08-16T22:25:22-07:00",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-08-17T02:03:46-07:00"
+     },
+     "kind": "lunar_penumbral",
+     "greatest": "2027-08-17T00:14:32-07:00"
+    },
+    "San Francisco Bay Area": {
+     "visible": [
+      [
+       "2027-08-16T22:25:22-07:00",
+       "2027-08-17T02:03:46-07:00"
+      ]
+     ],
+     "contacts": {
+      "p1": "2027-08-16T22:25:22-07:00",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-08-17T02:03:46-07:00"
+     },
+     "kind": "lunar_penumbral",
+     "greatest": "2027-08-17T00:14:32-07:00"
+    },
+    "Toronto": {
+     "visible": [
+      [
+       "2027-08-17T01:25:22-04:00",
+       "2027-08-17T05:03:46-04:00"
+      ]
+     ],
+     "contacts": {
+      "p1": "2027-08-17T01:25:22-04:00",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-08-17T05:03:46-04:00"
+     },
+     "kind": "lunar_penumbral",
+     "greatest": "2027-08-17T03:14:32-04:00"
+    },
+    "London": {
+     "visible": [],
+     "contacts": {
+      "p1": "2027-08-17T06:25:22+01:00",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-08-17T10:03:46+01:00"
+     },
+     "kind": "lunar_penumbral"
+    },
+    "Dubai": {
+     "visible": [],
+     "contacts": {
+      "p1": "2027-08-17T09:25:22+04:00",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-08-17T13:03:46+04:00"
+     },
+     "kind": "lunar_penumbral"
+    },
+    "Singapore": {
+     "visible": [],
+     "contacts": {
+      "p1": "2027-08-17T13:25:22+08:00",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-08-17T17:03:46+08:00"
+     },
+     "kind": "lunar_penumbral"
+    },
+    "New Delhi": {
+     "visible": [],
+     "contacts": {
+      "p1": "2027-08-17T10:55:22+05:30",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-08-17T14:33:46+05:30"
+     },
+     "kind": "lunar_penumbral"
+    },
+    "Mumbai": {
+     "visible": [],
+     "contacts": {
+      "p1": "2027-08-17T10:55:22+05:30",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-08-17T14:33:46+05:30"
+     },
+     "kind": "lunar_penumbral"
+    },
+    "Bengaluru": {
+     "visible": [],
+     "contacts": {
+      "p1": "2027-08-17T10:55:22+05:30",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-08-17T14:33:46+05:30"
+     },
+     "kind": "lunar_penumbral"
+    },
+    "Hyderabad": {
+     "visible": [],
+     "contacts": {
+      "p1": "2027-08-17T10:55:22+05:30",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-08-17T14:33:46+05:30"
+     },
+     "kind": "lunar_penumbral"
+    },
+    "Chennai": {
+     "visible": [],
+     "contacts": {
+      "p1": "2027-08-17T10:55:22+05:30",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-08-17T14:33:46+05:30"
+     },
+     "kind": "lunar_penumbral"
+    },
+    "Kolkata": {
+     "visible": [],
+     "contacts": {
+      "p1": "2027-08-17T10:55:22+05:30",
+      "u1": null,
+      "u2": null,
+      "u3": null,
+      "u4": null,
+      "p4": "2027-08-17T14:33:46+05:30"
+     },
+     "kind": "lunar_penumbral"
+    }
+   },
+   "greatest_utc": "2027-08-17T07:14:32+00:00"
+  }
+ ]
+}
